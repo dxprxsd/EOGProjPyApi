@@ -1,0 +1,98 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 4,
+    "strong_matches": 1,
+    "weak_matches": 1,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:50:21.199407",
+    "database": "dog",
+    "json_filename": "leads_1508.json"
+  },
+  "json_data": {
+    "id": "1508",
+    "uid": "52-ЗГО-000019",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "3",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T15:33:00.915+03:00",
+    "updated_at": "2021-10-20T17:26:13.188+03:00",
+    "status": "done",
+    "application_datetime": "2021-04-05T15:33:01.000+03:00",
+    "send_date": "2021-04-05T15:33:00.953+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1814292,
+    "eog_num": null,
+    "fl_id": 33521,
+    "addrob": "г. Нижний Новгород, ул. Ванеева 247, линия 23, помещение 9, ГК \"Трамплин\"",
+    "prim": "Согласование производства земляных работ. ЮЛ",
+    "branch": 0,
+    "createtime": "2025-05-20T12:51:00",
+    "modifytime": "2025-05-20T12:51:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-05-20T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 3,
+    "num_dem": 582,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-3-00582-25",
+    "paytype": 0,
+    "dem_type": 15,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 2299,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 34638605,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование пр-ства земл. работ",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "3",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": [
+      {
+        "match_type": "Совпадение типа заявки",
+        "description": "Обнаружено совпадение по типу заявки",
+        "json_fields": {
+          "comment": "",
+          "object_name": "3",
+          "organization": "ПАО «Газпром газораспределение Нижний Новгород»"
+        },
+        "db_type_info": {
+          "type_id": 15,
+          "type_name": "Согласование пр-ства земл. работ",
+          "type_comment": "3",
+          "type_short": ""
+        },
+        "matches_found": [
+          "Комментарий типа: 3"
+        ],
+        "match_score": 3
+      }
+    ]
+  }
+}

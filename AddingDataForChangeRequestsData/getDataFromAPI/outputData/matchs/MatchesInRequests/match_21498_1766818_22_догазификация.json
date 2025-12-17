@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:19:48.352644",
+    "database": "dog",
+    "json_filename": "leads_21498.json"
+  },
+  "json_data": {
+    "id": "21498",
+    "uid": "46-01-0000027",
+    "user_full_name": "Новгородский Новгород Н",
+    "user_phone": "+79891165969",
+    "user_email": "test3@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-18T12:22:13.577+03:00",
+    "updated_at": "2024-11-18T12:49:00.866+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-18T12:22:14.000+03:00",
+    "send_date": "2024-11-18T12:22:13.670+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1766818,
+    "eog_num": "52-01-0074334",
+    "fl_id": 1023624,
+    "addrob": "Нижегородская обл., Бор г., Ивонькино (Краснослободский с/с) д., Ивонькино (Краснослободский с/с), уч 78Б",
+    "prim": "Догазификация",
+    "branch": 5,
+    "createtime": "2024-11-18T14:02:00",
+    "modifytime": "2024-11-18T00:00:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-18T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 4,
+    "type_comm": 8,
+    "num_dem": 923,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-4-8-00923-24",
+    "paytype": 0,
+    "dem_type": 22,
+    "pay_client": 82,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 1815,
+    "source": 5,
+    "id_currant_d": 26235398,
+    "notification_method": 2,
+    "id_object": 1558006,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

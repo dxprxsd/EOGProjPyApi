@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:43:11.141072",
+    "database": "dog",
+    "json_filename": "leads_2411.json"
+  },
+  "json_data": {
+    "id": "2411",
+    "uid": "52-01-0000045",
+    "user_full_name": "Модина Анастасия Андреевна",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-24T14:45:31.306+03:00",
+    "updated_at": "2022-12-20T12:00:18.664+03:00",
+    "status": "registered",
+    "application_datetime": "2021-08-24T14:45:31.000+03:00",
+    "send_date": "2021-08-24T14:45:31.343+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1426898,
+    "eog_num": "52-01-0000045",
+    "fl_id": 485106,
+    "addrob": "РФ, Нижегородская обл, Балахнинский муниципальный район, г.п.р.п. Малое Козино, рп. Лукино ул. Пырская, д.4",
+    "prim": "Догазификация",
+    "branch": 3,
+    "createtime": "2021-11-30T08:55:00",
+    "modifytime": "2022-09-19T00:00:00",
+    "n1": 7,
+    "n2": 1,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-11-30T00:00:00",
+    "fil_add": 1,
+    "fil_exec": 1,
+    "type_comm": 8,
+    "num_dem": 500,
+    "ndog": "",
+    "datedog": null,
+    "nz": "1-1-8-00500-21",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 58,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1202,
+    "modifiedby": 1202,
+    "source": 5,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1220358,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000045",
+        "db_value": "52-01-0000045"
+      }
+    ],
+    "type_matches": []
+  }
+}

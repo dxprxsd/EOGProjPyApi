@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:28:30.395890",
+    "database": "dog",
+    "json_filename": "leads_22059.json"
+  },
+  "json_data": {
+    "id": "22059",
+    "uid": "52-01-0000151",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-17T19:53:29.342+03:00",
+    "updated_at": "2025-02-17T19:55:31.507+03:00",
+    "status": "document_check",
+    "application_datetime": "2025-02-17T19:53:30.000+03:00",
+    "send_date": "2025-02-17T19:53:29.771+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1378380,
+    "eog_num": "52-01-0000151",
+    "fl_id": 806711,
+    "addrob": "Нижегородская область, Володарский р-н, рп. Центральный, ул. Лесная, д.5 А",
+    "prim": "Догазификация",
+    "branch": 7,
+    "createtime": "2021-08-03T10:59:00",
+    "modifytime": "2022-09-27T00:00:00",
+    "n1": 7,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-08-03T00:00:00",
+    "fil_add": 1,
+    "fil_exec": 1,
+    "type_comm": 8,
+    "num_dem": 3,
+    "ndog": "",
+    "datedog": null,
+    "nz": "1-1-8-00003-21",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 58,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1183,
+    "modifiedby": 1530,
+    "source": 2,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1228680,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000151",
+        "db_value": "52-01-0000151"
+      }
+    ],
+    "type_matches": []
+  }
+}

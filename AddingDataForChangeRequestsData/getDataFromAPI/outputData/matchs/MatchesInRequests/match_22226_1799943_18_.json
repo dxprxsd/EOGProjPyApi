@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:16:48.631331",
+    "database": "dog",
+    "json_filename": "leads_22226.json"
+  },
+  "json_data": {
+    "id": "22226",
+    "uid": "52-01-0000153",
+    "user_full_name": "Абраменкова Анна Викторовна",
+    "user_phone": "84537886758",
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-03-18T14:04:36.016+03:00",
+    "updated_at": "2025-03-18T14:44:05.789+03:00",
+    "status": "complex_implementation",
+    "application_datetime": "2025-03-18T14:04:36.000+03:00",
+    "send_date": "2025-03-18T14:04:36.232+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1799943,
+    "eog_num": "",
+    "fl_id": 9685,
+    "addrob": "\"Комплекс военных казарм (Красные казармы). Восточный корпус г. Н. Новгород, ул. Нижне-Волжская набережная, д. 1б (литера Б)\"",
+    "prim": "Акт разграничения экспл. отв-ти",
+    "branch": 19,
+    "createtime": "2025-03-18T10:42:00",
+    "modifytime": "2025-03-18T00:00:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-03-18T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 4,
+    "num_dem": 8,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-4-00008-25",
+    "paytype": 0,
+    "dem_type": 18,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 2172,
+    "source": 0,
+    "id_currant_d": 31315856,
+    "notification_method": 0,
+    "id_object": 1579250,
+    "dem_type_info": {
+      "name_type": "Акт разграничения экспл. отв-ти",
+      "user_perm": "1",
+      "type_comm": "4",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

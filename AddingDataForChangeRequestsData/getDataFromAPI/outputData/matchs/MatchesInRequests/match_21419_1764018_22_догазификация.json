@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:46:27.385655",
+    "database": "dog",
+    "json_filename": "leads_21419.json"
+  },
+  "json_data": {
+    "id": "21419",
+    "uid": "45-28-0000199",
+    "user_full_name": "  ",
+    "user_phone": "+74951236985",
+    "user_email": null,
+    "object_name": "Объект ООО",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-07T12:51:08.269+03:00",
+    "updated_at": "2024-11-28T09:31:35.134+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-07T12:51:08.000+03:00",
+    "send_date": "2024-11-07T12:51:08.361+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1764018,
+    "eog_num": "52-01-0073636",
+    "fl_id": 1006416,
+    "addrob": "Нижегородская обл, г Бор, ж/р Горелово, ул 3-я, уч 30",
+    "prim": "Догазификация",
+    "branch": 5,
+    "createtime": "2024-11-07T10:06:00",
+    "modifytime": "2024-11-28T00:00:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-07T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 4,
+    "type_comm": 8,
+    "num_dem": 903,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-4-8-00903-24",
+    "paytype": 0,
+    "dem_type": 22,
+    "pay_client": 82,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 1471,
+    "source": 5,
+    "id_currant_d": 25989550,
+    "notification_method": 0,
+    "id_object": 1566172,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

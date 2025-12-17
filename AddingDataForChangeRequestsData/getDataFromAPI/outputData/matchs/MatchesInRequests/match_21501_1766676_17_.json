@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:18:55.704260",
+    "database": "dog",
+    "json_filename": "leads_21501.json"
+  },
+  "json_data": {
+    "id": "21501",
+    "uid": "46-01-0000030",
+    "user_full_name": null,
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-18T14:03:30.489+03:00",
+    "updated_at": "2024-11-18T14:05:32.322+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-18T14:03:31.000+03:00",
+    "send_date": "2024-11-18T14:03:30.586+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1766676,
+    "eog_num": "",
+    "fl_id": 795663,
+    "addrob": "рп. Красные Баки, ул. Им Свердлова, д. 44А, кв. 1",
+    "prim": "Прочие (временно!)",
+    "branch": 5,
+    "createtime": "2024-11-18T10:19:00",
+    "modifytime": "2024-11-18T10:19:00",
+    "n1": 5,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-18T00:00:00",
+    "fil_add": 4,
+    "fil_exec": 4,
+    "type_comm": 2,
+    "num_dem": 8077,
+    "ndog": "",
+    "datedog": null,
+    "nz": "4-4-2-08077-24",
+    "paytype": 2,
+    "dem_type": 17,
+    "pay_client": 24,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1050,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1219407,
+    "dem_type_info": {
+      "name_type": "Прочие (временно!)",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

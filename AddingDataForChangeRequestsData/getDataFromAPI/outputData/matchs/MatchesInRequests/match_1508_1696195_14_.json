@@ -1,0 +1,98 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 4,
+    "strong_matches": 1,
+    "weak_matches": 1,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:50:17.554436",
+    "database": "dog",
+    "json_filename": "leads_1508.json"
+  },
+  "json_data": {
+    "id": "1508",
+    "uid": "52-ЗГО-000019",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "3",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T15:33:00.915+03:00",
+    "updated_at": "2021-10-20T17:26:13.188+03:00",
+    "status": "done",
+    "application_datetime": "2021-04-05T15:33:01.000+03:00",
+    "send_date": "2021-04-05T15:33:00.953+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1696195,
+    "eog_num": null,
+    "fl_id": 34301,
+    "addrob": "Нижегородская обл., Бор г., 1. г. Бор ул Малахова, 32 ГРП №4. 2. г.Бор, ул Буденного, 51 ГРП №9 3. г.Бор, п. Неклюдово, кв-л дружба, 12 ГРП №11 3. г.Бор, п Неклюдово ул Клубная 5 ГРП №12  5. г Бор ул Фомина 15 задвижка в колодце, 6 г Бор кв-л Дружба 10а задвижка в колодце 7. г.Бор Стеклозаводское ш задвижка в колодце 8. г Бор ул Бабушкина 10 ГРП №13, топография",
+    "prim": "Уточнение коммуникаций на топ. карте. ЮЛ",
+    "branch": 0,
+    "createtime": "2024-04-09T09:38:00",
+    "modifytime": "2024-04-09T09:38:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2024-04-09T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 4,
+    "type_comm": 3,
+    "num_dem": 679,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-4-3-00679-24",
+    "paytype": 0,
+    "dem_type": 14,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 18862284,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование топосновы",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "3",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": [
+      {
+        "match_type": "Совпадение типа заявки",
+        "description": "Обнаружено совпадение по типу заявки",
+        "json_fields": {
+          "comment": "",
+          "object_name": "3",
+          "organization": "ПАО «Газпром газораспределение Нижний Новгород»"
+        },
+        "db_type_info": {
+          "type_id": 14,
+          "type_name": "Согласование топосновы",
+          "type_comment": "3",
+          "type_short": ""
+        },
+        "matches_found": [
+          "Комментарий типа: 3"
+        ],
+        "match_score": 3
+      }
+    ]
+  }
+}

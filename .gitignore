@@ -1,0 +1,28 @@
+# Большие данные
+requests_data_output/
+data_output/
+output/
+temp/
+tmp/
+
+# Логи
+*.log
+logs/
+
+# Кэши
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Конфиги среды
+.env
+.env.local
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

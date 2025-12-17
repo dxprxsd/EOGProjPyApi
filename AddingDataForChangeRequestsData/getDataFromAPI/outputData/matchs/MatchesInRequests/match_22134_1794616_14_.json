@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:33:41.029391",
+    "database": "dog",
+    "json_filename": "leads_22134.json"
+  },
+  "json_data": {
+    "id": "22134",
+    "uid": "12-02-0000769",
+    "user_full_name": "Метип Экбще Зкемочопяжфе",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-27T18:00:05.819+03:00",
+    "updated_at": "2025-03-04T12:38:08.774+03:00",
+    "status": "in_progress",
+    "application_datetime": "2025-02-27T18:00:06.000+03:00",
+    "send_date": "2025-02-27T18:00:06.035+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1794616,
+    "eog_num": null,
+    "fl_id": 16398,
+    "addrob": "г.Н.Новгород, от ТК-10 у д.12 по ул.Ярославская до Тк-1 здания котоельной по ул. Ярославская,д.1 ; от ТК-13-2б у д.22а по ул.Чаадаева до ТК-13-4 у д.26 по ул. Чаадаева; от д.21к13(ЦТП)-165) по пр. Гагарина до ТК-618 к1 у д.21к8 по пр.Гагарина, от ТК-615 у д.21к8 по пр.Гагарина до ТК-618 к2 у д.21к9 по пр.Гагариина;от ТК-206-16 у д.22 по ул.Воровского до д. 93а по ул.Большая Покровская; от ТК-509 к9 у д.26 по ул.Коминтерна до ввода в д.24 по ул.Коминтерна; от ТК-501-9 у д. 48 по ул.Грузинская до ТК-501-11 у д.33 по ул. Октябрьская",
+    "prim": "Уточнение коммуникаций на топ. карте. ЮЛ",
+    "branch": 0,
+    "createtime": "2025-02-27T15:21:00",
+    "modifytime": "2025-03-04T13:38:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-02-27T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 3,
+    "num_dem": 254,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-3-00254-25",
+    "paytype": 0,
+    "dem_type": 14,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1853,
+    "modifiedby": 1853,
+    "source": 0,
+    "id_currant_d": 30867474,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование топосновы",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

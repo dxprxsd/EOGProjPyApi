@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:51:37.697840",
+    "database": "dog",
+    "json_filename": "leads_21485.json"
+  },
+  "json_data": {
+    "id": "21485",
+    "uid": "46-01-0000025",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-15T14:32:06.509+03:00",
+    "updated_at": "2024-11-15T14:34:08.303+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-15T14:32:07.000+03:00",
+    "send_date": "2024-11-15T14:32:06.581+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1766339,
+    "eog_num": "52-29-0073040",
+    "fl_id": 548914,
+    "addrob": "г. Нижний Новгород, тер. СНТ Факел, земельный участок 177",
+    "prim": "Догазификация СНТ",
+    "branch": 19,
+    "createtime": "2024-11-15T10:26:00",
+    "modifytime": "2024-11-15T10:26:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-15T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 12,
+    "num_dem": 835,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-12-00835-24",
+    "paytype": 1,
+    "dem_type": 30,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1258,
+    "modifiedby": 0,
+    "source": 5,
+    "id_currant_d": 0,
+    "notification_method": 1,
+    "id_object": 1567720,
+    "dem_type_info": {
+      "name_type": "Догазификация СНТ",
+      "user_perm": "1",
+      "type_comm": "12",
+      "name_short": "догаз. СНТ"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

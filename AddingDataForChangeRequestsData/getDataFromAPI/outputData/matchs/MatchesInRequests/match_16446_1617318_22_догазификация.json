@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:25:54.642320",
+    "database": "dog",
+    "json_filename": "leads_16446.json"
+  },
+  "json_data": {
+    "id": "16446",
+    "uid": "66-01-0000204",
+    "user_full_name": "Будлянский Сергей Александрович",
+    "user_phone": "+79065790145",
+    "user_email": "psnspyro@gmail.com",
+    "object_name": null,
+    "organization_name": "ГАЗЭКС",
+    "created_at": "2023-07-24T09:59:51.040+03:00",
+    "updated_at": "2023-07-24T09:59:53.719+03:00",
+    "status": "executor_selection",
+    "application_datetime": "2023-07-24T09:59:51.000+03:00",
+    "send_date": "2023-07-24T09:59:51.074+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1617318,
+    "eog_num": "52-01-0037932",
+    "fl_id": 938292,
+    "addrob": "Нижегородская обл., Богородский р-н, Березовка д., Юбилейная ул., 43",
+    "prim": "Догазификация",
+    "branch": 4,
+    "createtime": "2023-07-24T19:20:00",
+    "modifytime": "2023-07-24T19:20:00",
+    "n1": 4,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2023-07-24T00:00:00",
+    "fil_add": 3,
+    "fil_exec": 3,
+    "type_comm": 8,
+    "num_dem": 1509,
+    "ndog": "",
+    "datedog": null,
+    "nz": "3-3-8-01509-23",
+    "paytype": 0,
+    "dem_type": 22,
+    "pay_client": 55,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1077,
+    "modifiedby": 0,
+    "source": 5,
+    "id_currant_d": 10814075,
+    "notification_method": 0,
+    "id_object": 1467841,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

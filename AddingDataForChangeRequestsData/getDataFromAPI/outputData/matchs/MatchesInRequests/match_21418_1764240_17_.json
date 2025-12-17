@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:27:35.799929",
+    "database": "dog",
+    "json_filename": "leads_21418.json"
+  },
+  "json_data": {
+    "id": "21418",
+    "uid": "45-01-0000198",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-07T12:40:26.618+03:00",
+    "updated_at": "2024-11-07T12:44:58.070+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-07T12:40:27.000+03:00",
+    "send_date": "2024-11-07T12:40:26.795+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1764240,
+    "eog_num": "",
+    "fl_id": 1021312,
+    "addrob": "Пильнинский р-н, с. Медяна, ул. Вишневая, д. 63",
+    "prim": "замена ПГ,ВПГ,котла кран-3шт,шланг-3шт",
+    "branch": 13,
+    "createtime": "2024-11-07T15:56:00",
+    "modifytime": "2024-11-07T15:56:00",
+    "n1": 13,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-07T00:00:00",
+    "fil_add": 6,
+    "fil_exec": 6,
+    "type_comm": 2,
+    "num_dem": 5474,
+    "ndog": "",
+    "datedog": null,
+    "nz": "6-6-2-05474-24",
+    "paytype": 0,
+    "dem_type": 17,
+    "pay_client": 191,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1005,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 335617,
+    "dem_type_info": {
+      "name_type": "Прочие (временно!)",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

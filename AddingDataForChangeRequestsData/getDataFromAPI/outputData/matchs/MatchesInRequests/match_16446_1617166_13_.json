@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:25:54.593830",
+    "database": "dog",
+    "json_filename": "leads_16446.json"
+  },
+  "json_data": {
+    "id": "16446",
+    "uid": "66-01-0000204",
+    "user_full_name": "Будлянский Сергей Александрович",
+    "user_phone": "+79065790145",
+    "user_email": "psnspyro@gmail.com",
+    "object_name": null,
+    "organization_name": "ГАЗЭКС",
+    "created_at": "2023-07-24T09:59:51.040+03:00",
+    "updated_at": "2023-07-24T09:59:53.719+03:00",
+    "status": "executor_selection",
+    "application_datetime": "2023-07-24T09:59:51.000+03:00",
+    "send_date": "2023-07-24T09:59:51.074+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1617166,
+    "eog_num": "-  -",
+    "fl_id": 938086,
+    "addrob": "г. Нижний Новгород  ул. Лескова, д.39  кв.16",
+    "prim": "Инструктаж при выдаче аб. книжки",
+    "branch": 18,
+    "createtime": "2023-07-24T13:44:00",
+    "modifytime": "2023-07-24T13:44:00",
+    "n1": 21,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2023-07-24T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 2,
+    "num_dem": 11654,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-2-11654-23",
+    "paytype": 1,
+    "dem_type": 13,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1856,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1033066,
+    "dem_type_info": {
+      "name_type": "Инструктаж при выдаче аб. книжки",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

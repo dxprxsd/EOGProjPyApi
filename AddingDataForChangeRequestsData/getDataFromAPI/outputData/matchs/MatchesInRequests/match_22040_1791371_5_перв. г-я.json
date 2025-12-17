@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:16:29.650195",
+    "database": "dog",
+    "json_filename": "leads_22040.json"
+  },
+  "json_data": {
+    "id": "22040",
+    "uid": "52-01-0000146",
+    "user_full_name": null,
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-17T10:26:12.806+03:00",
+    "updated_at": "2025-02-17T15:36:42.754+03:00",
+    "status": "cancelled",
+    "application_datetime": "2025-02-17T10:26:13.000+03:00",
+    "send_date": "2025-02-17T10:26:13.244+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1791371,
+    "eog_num": "52-02-0078979",
+    "fl_id": 38365,
+    "addrob": "Нижегородская обл., Сокольский р-н, Сокольское рп, Осенняя ул., уч. 52:07:1100004:4523 зем.уч 58 блок 1",
+    "prim": "Первичная газификация",
+    "branch": 26,
+    "createtime": "2025-02-17T09:43:00",
+    "modifytime": "2025-02-17T00:00:00",
+    "n1": 5,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-02-17T00:00:00",
+    "fil_add": 4,
+    "fil_exec": 4,
+    "type_comm": 0,
+    "num_dem": 89,
+    "ndog": "",
+    "datedog": null,
+    "nz": "4-4-0-00089-25",
+    "paytype": 0,
+    "dem_type": 5,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1069,
+    "modifiedby": 1069,
+    "source": 0,
+    "id_currant_d": 29916444,
+    "notification_method": 2,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Первичная газификация",
+      "user_perm": "1",
+      "type_comm": "0",
+      "name_short": "перв. г-я"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:28:15.535153",
+    "database": "dog",
+    "json_filename": "leads_2484.json"
+  },
+  "json_data": {
+    "id": "2484",
+    "uid": "52-01-0000065",
+    "user_full_name": "Трусихина Светлана Николаевна",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-25T14:12:41.358+03:00",
+    "updated_at": "2022-12-20T12:00:19.130+03:00",
+    "status": "registered",
+    "application_datetime": "2021-08-25T14:12:42.000+03:00",
+    "send_date": "2021-08-25T14:12:42.272+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1452544,
+    "eog_num": "52-01-0000065",
+    "fl_id": 765821,
+    "addrob": "Нижегородская обл., Вадский р-н с. Петлино ул. Школьная, д.1 А",
+    "prim": "Догазификация",
+    "branch": 24,
+    "createtime": "2022-01-20T08:12:00",
+    "modifytime": "2022-01-20T08:12:00",
+    "n1": 4,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2022-01-20T00:00:00",
+    "fil_add": 3,
+    "fil_exec": 3,
+    "type_comm": 8,
+    "num_dem": 214,
+    "ndog": "",
+    "datedog": null,
+    "nz": "3-3-8-00214-22",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 133,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1501,
+    "modifiedby": 0,
+    "source": 2,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1328889,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000065",
+        "db_value": "52-01-0000065"
+      }
+    ],
+    "type_matches": []
+  }
+}

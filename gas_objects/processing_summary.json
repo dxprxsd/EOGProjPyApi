@@ -1,0 +1,16 @@
+{
+  "processing_summary": {
+    "total_objects_processed": 439472,
+    "processing_date": "2025-10-10T09:12:14.113348",
+    "base_directory": "gas_objects",
+    "tables_processed": [
+      "pto_grp",
+      "pto_obj_adr"
+    ]
+  },
+  "file_structure": {
+    "pto_grp": "Папка с объектами из таблицы pto_grp",
+    "pto_obj_adr": "Папка с объектами из таблицы pto_obj_adr"
+  },
+  "notes": "Каждый объект сохранен в отдельном JSON файле"
+}

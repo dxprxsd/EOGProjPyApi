@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:33:23.852555",
+    "database": "dog",
+    "json_filename": "leads_21497.json"
+  },
+  "json_data": {
+    "id": "21497",
+    "uid": "46-01-0000026",
+    "user_full_name": "Представительный Представитель ",
+    "user_phone": "+79251165633",
+    "user_email": "test2@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-18T11:57:56.742+03:00",
+    "updated_at": "2024-11-18T12:16:02.521+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-18T11:57:57.000+03:00",
+    "send_date": "2024-11-18T11:57:56.927+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1766857,
+    "eog_num": null,
+    "fl_id": 1012156,
+    "addrob": "607510, Нижегородская обл., Сергачский р-н, Сосновка с, Советская ул., д. 10, кв. 1",
+    "prim": "Установка и замена приборов учета газа.",
+    "branch": 0,
+    "createtime": "2024-11-18T14:50:00",
+    "modifytime": "2024-11-18T15:00:00",
+    "n1": 13,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-18T00:00:00",
+    "fil_add": 6,
+    "fil_exec": 6,
+    "type_comm": 2,
+    "num_dem": 5675,
+    "ndog": "",
+    "datedog": null,
+    "nz": "6-6-2-05675-24",
+    "paytype": 0,
+    "dem_type": 4,
+    "pay_client": 109,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1780,
+    "modifiedby": 1780,
+    "source": 0,
+    "id_currant_d": 26242796,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Установка счетчика",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

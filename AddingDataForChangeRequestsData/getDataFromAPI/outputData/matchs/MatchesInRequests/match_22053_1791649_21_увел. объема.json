@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:36:43.508182",
+    "database": "dog",
+    "json_filename": "leads_22053.json"
+  },
+  "json_data": {
+    "id": "22053",
+    "uid": "52-01-0000149",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-17T15:24:45.726+03:00",
+    "updated_at": "2025-02-17T23:05:24.649+03:00",
+    "status": "annulled",
+    "application_datetime": "2025-02-17T15:24:46.000+03:00",
+    "send_date": "2025-02-17T15:24:46.179+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1791649,
+    "eog_num": "52-02-0079058",
+    "fl_id": 647249,
+    "addrob": "г. Нижний Новгород, ул. Гейне, д. 1А",
+    "prim": "Увеличение объема газа",
+    "branch": 19,
+    "createtime": "2025-02-17T15:21:00",
+    "modifytime": "2025-02-17T00:00:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2025-02-17T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 6,
+    "num_dem": 67,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-6-00067-25",
+    "paytype": 1,
+    "dem_type": 21,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 2172,
+    "modifiedby": 2172,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 2,
+    "id_object": 1224158,
+    "dem_type_info": {
+      "name_type": "Увеличение объема газа",
+      "user_perm": "1",
+      "type_comm": "6",
+      "name_short": "увел. объема"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:50:18.466472",
+    "database": "dog",
+    "json_filename": "leads_1508.json"
+  },
+  "json_data": {
+    "id": "1508",
+    "uid": "52-ЗГО-000019",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "3",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T15:33:00.915+03:00",
+    "updated_at": "2021-10-20T17:26:13.188+03:00",
+    "status": "done",
+    "application_datetime": "2021-04-05T15:33:01.000+03:00",
+    "send_date": "2021-04-05T15:33:00.953+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1719737,
+    "eog_num": null,
+    "fl_id": 38513,
+    "addrob": "Реконструкция теплотрассы отопления и ГВС от ТК между д.4 и д.6 по пр. Ильича до ТК у д.22 пр.Ильича",
+    "prim": "Уточнение коммуникаций на топ. карте. ЮЛ",
+    "branch": 0,
+    "createtime": "2024-07-10T14:44:00",
+    "modifytime": "2024-07-10T14:44:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2024-07-10T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 3,
+    "num_dem": 1367,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-3-01367-24",
+    "paytype": 0,
+    "dem_type": 14,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 22013057,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование топосновы",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [],
+    "type_matches": [
+      {
+        "match_type": "Совпадение типа заявки",
+        "description": "Обнаружено совпадение по типу заявки",
+        "json_fields": {
+          "comment": "",
+          "object_name": "3",
+          "organization": "ПАО «Газпром газораспределение Нижний Новгород»"
+        },
+        "db_type_info": {
+          "type_id": 14,
+          "type_name": "Согласование топосновы",
+          "type_comment": "3",
+          "type_short": ""
+        },
+        "matches_found": [
+          "Комментарий типа: 3"
+        ],
+        "match_score": 3
+      }
+    ]
+  }
+}

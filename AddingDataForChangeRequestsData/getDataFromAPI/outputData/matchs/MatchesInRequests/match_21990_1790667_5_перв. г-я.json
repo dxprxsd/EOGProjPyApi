@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:41:34.968306",
+    "database": "dog",
+    "json_filename": "leads_21990.json"
+  },
+  "json_data": {
+    "id": "21990",
+    "uid": "52-01-0000142",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-13T15:40:42.527+03:00",
+    "updated_at": "2025-02-13T15:42:45.417+03:00",
+    "status": "document_check",
+    "application_datetime": "2025-02-13T15:40:43.000+03:00",
+    "send_date": "2025-02-13T15:40:43.022+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1790667,
+    "eog_num": "52-02-0078776",
+    "fl_id": 5644,
+    "addrob": "606480, Нижегородская обл., Бор г., Октябрьский п., Молодежная ул., д. 16",
+    "prim": "Первичная газификация",
+    "branch": 5,
+    "createtime": "2025-02-13T09:59:00",
+    "modifytime": "2025-02-13T00:00:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-02-13T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 4,
+    "type_comm": 0,
+    "num_dem": 65,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-4-0-00065-25",
+    "paytype": 0,
+    "dem_type": 5,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 1815,
+    "source": 0,
+    "id_currant_d": 29812397,
+    "notification_method": 0,
+    "id_object": 1576853,
+    "dem_type_info": {
+      "name_type": "Первичная газификация",
+      "user_perm": "1",
+      "type_comm": "0",
+      "name_short": "перв. г-я"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

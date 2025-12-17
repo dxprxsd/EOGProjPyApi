@@ -1,0 +1,91 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:45:35.903700",
+    "database": "dog",
+    "json_filename": "leads_21923.json"
+  },
+  "json_data": {
+    "id": "21923",
+    "uid": "64-02-0000081",
+    "user_full_name": "Анемяч3 Анилвиъ3 Укбичег3",
+    "user_phone": "",
+    "user_email": null,
+    "object_name": "4",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-01-31T00:10:05.964+03:00",
+    "updated_at": "2025-02-27T13:44:59.052+03:00",
+    "status": "in_progress",
+    "application_datetime": "2025-01-31T00:10:06.000+03:00",
+    "send_date": "2025-01-31T00:10:06.061+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1408387,
+    "eog_num": null,
+    "fl_id": 23409,
+    "addrob": "г. Нижний Новгород, ул. Грузинская, д.37Б",
+    "prim": "Акт разграничения экспл. отв-ти",
+    "branch": 0,
+    "createtime": "2021-10-19T10:49:00",
+    "modifytime": "2021-10-19T10:49:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2021-10-19T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 4,
+    "num_dem": 367,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-4-00367-21",
+    "paytype": 1,
+    "dem_type": 18,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 897,
+    "modifiedby": 0,
+    "source": 1,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Акт разграничения экспл. отв-ти",
+      "user_perm": "1",
+      "type_comm": "4",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [],
+    "type_matches": [
+      {
+        "match_type": "Совпадение типа заявки",
+        "description": "Обнаружено совпадение по типу заявки",
+        "json_fields": {
+          "comment": "",
+          "object_name": "4",
+          "organization": "ПАО «Газпром газораспределение Нижний Новгород»"
+        },
+        "db_type_info": {
+          "type_id": 18,
+          "type_name": "Акт разграничения экспл. отв-ти",
+          "type_comment": "4",
+          "type_short": ""
+        },
+        "matches_found": [
+          "Комментарий типа: 4"
+        ],
+        "match_score": 3
+      }
+    ]
+  }
+}

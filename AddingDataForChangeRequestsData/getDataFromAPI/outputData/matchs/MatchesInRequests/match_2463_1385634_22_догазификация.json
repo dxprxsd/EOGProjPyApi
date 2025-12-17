@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:53:45.907843",
+    "database": "dog",
+    "json_filename": "leads_2463.json"
+  },
+  "json_data": {
+    "id": "2463",
+    "uid": "52-01-0000048",
+    "user_full_name": "Кульков Владимир Александрович",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-25T11:33:25.615+03:00",
+    "updated_at": "2022-12-20T12:00:18.945+03:00",
+    "status": "registered",
+    "application_datetime": "2021-08-25T11:33:26.000+03:00",
+    "send_date": "2021-08-25T11:33:25.645+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1385634,
+    "eog_num": "52-01-0000048",
+    "fl_id": 811459,
+    "addrob": "Нижегородская обл, Кстовский р-н, в районе с. Елховка, ТИЗ \"Елховка\" , уч. В-157",
+    "prim": "Догазификация",
+    "branch": 8,
+    "createtime": "2021-08-23T14:23:00",
+    "modifytime": "2022-04-18T00:00:00",
+    "n1": 4,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-08-23T00:00:00",
+    "fil_add": 3,
+    "fil_exec": 3,
+    "type_comm": 8,
+    "num_dem": 131,
+    "ndog": "",
+    "datedog": null,
+    "nz": "3-3-8-00131-21",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 56,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 554,
+    "modifiedby": 206,
+    "source": 5,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1352294,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000048",
+        "db_value": "52-01-0000048"
+      }
+    ],
+    "type_matches": []
+  }
+}

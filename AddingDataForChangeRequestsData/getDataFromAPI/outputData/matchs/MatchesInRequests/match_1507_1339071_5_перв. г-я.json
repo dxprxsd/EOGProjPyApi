@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:37:26.599100",
+    "database": "dog",
+    "json_filename": "leads_1507.json"
+  },
+  "json_data": {
+    "id": "1507",
+    "uid": "52-ЗГО-000017",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "п",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T14:18:51.055+03:00",
+    "updated_at": "2021-10-20T17:26:13.146+03:00",
+    "status": "denied",
+    "application_datetime": "2021-04-05T14:18:52.000+03:00",
+    "send_date": "2021-04-05T14:18:52.376+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1339071,
+    "eog_num": "",
+    "fl_id": 783499,
+    "addrob": "Нижегородская область г. Выкса рп. Шиморское ул. Садовая, д.25",
+    "prim": "Первичная газификация",
+    "branch": 6,
+    "createtime": "2021-04-05T10:26:00",
+    "modifytime": "2022-01-31T00:00:00",
+    "n1": 12,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-04-05T00:00:00",
+    "fil_add": 5,
+    "fil_exec": 5,
+    "type_comm": 0,
+    "num_dem": 294,
+    "ndog": "",
+    "datedog": null,
+    "nz": "5-5-0-00294-21",
+    "paytype": 1,
+    "dem_type": 5,
+    "pay_client": 73,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1151,
+    "modifiedby": 1156,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1336677,
+    "dem_type_info": {
+      "name_type": "Первичная газификация",
+      "user_perm": "1",
+      "type_comm": "0",
+      "name_short": "перв. г-я"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "п",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

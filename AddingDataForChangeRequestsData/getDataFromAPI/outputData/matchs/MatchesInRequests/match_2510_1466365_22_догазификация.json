@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:51:19.019177",
+    "database": "dog",
+    "json_filename": "leads_2510.json"
+  },
+  "json_data": {
+    "id": "2510",
+    "uid": "52-01-0000091",
+    "user_full_name": "Галкин Михаил Иванович",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-25T14:13:00.242+03:00",
+    "updated_at": "2022-12-20T12:00:19.379+03:00",
+    "status": "registered",
+    "application_datetime": "2021-08-25T14:13:01.000+03:00",
+    "send_date": "2021-08-25T14:13:00.573+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1466365,
+    "eog_num": "52-01-0000091",
+    "fl_id": 782983,
+    "addrob": "Нижегородская область, Кстовский р-н д. Подвалиха ул. Овражная, д.44",
+    "prim": "Догазификация",
+    "branch": 8,
+    "createtime": "2022-03-03T10:24:00",
+    "modifytime": "2022-03-03T10:24:00",
+    "n1": 4,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2022-03-03T00:00:00",
+    "fil_add": 3,
+    "fil_exec": 3,
+    "type_comm": 8,
+    "num_dem": 855,
+    "ndog": "",
+    "datedog": null,
+    "nz": "3-3-8-00855-22",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 56,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1307,
+    "modifiedby": 0,
+    "source": 5,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1336370,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000091",
+        "db_value": "52-01-0000091"
+      }
+    ],
+    "type_matches": []
+  }
+}

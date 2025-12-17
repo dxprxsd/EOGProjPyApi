@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:42:56.468528",
+    "database": "dog",
+    "json_filename": "leads_2475.json"
+  },
+  "json_data": {
+    "id": "2475",
+    "uid": "52-01-0000060",
+    "user_full_name": "Фролова Лариса Сергеевна",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-25T11:33:34.947+03:00",
+    "updated_at": "2022-12-20T12:00:19.064+03:00",
+    "status": "registered",
+    "application_datetime": "2021-08-25T11:33:35.000+03:00",
+    "send_date": "2021-08-25T11:33:34.984+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1474177,
+    "eog_num": "52-01-0000060",
+    "fl_id": 860941,
+    "addrob": "г. Нижний Новгород, проезд Двинский (садовый домик №83, садоводческое товарищество \"Вымпел\")",
+    "prim": "Догазификация",
+    "branch": 19,
+    "createtime": "2022-03-23T12:41:00",
+    "modifytime": "2022-09-09T00:00:00",
+    "n1": 31,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2022-03-23T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 8,
+    "num_dem": 1708,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-8-01708-22",
+    "paytype": 0,
+    "dem_type": 22,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1295,
+    "modifiedby": 909,
+    "source": 5,
+    "id_currant_d": 854362,
+    "notification_method": 0,
+    "id_object": 1395335,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000060",
+        "db_value": "52-01-0000060"
+      }
+    ],
+    "type_matches": []
+  }
+}

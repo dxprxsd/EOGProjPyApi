@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:27:35.795056",
+    "database": "dog",
+    "json_filename": "leads_21418.json"
+  },
+  "json_data": {
+    "id": "21418",
+    "uid": "45-01-0000198",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-07T12:40:26.618+03:00",
+    "updated_at": "2024-11-07T12:44:58.070+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-07T12:40:27.000+03:00",
+    "send_date": "2024-11-07T12:40:26.795+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1764216,
+    "eog_num": null,
+    "fl_id": 40236,
+    "addrob": "1. Павлово-Сосновское-Лесуново-Мухтолово-Саконы км 0+000-км 1+945 в Павловском р-не Нижегородской обл; 2. Ряжск-Касимов-Муром-Н.Новгород км 2+840 - км 3+940 в Павловском р-не Нижегородской обл;",
+    "prim": "Согласование производства земляных работ. ЮЛ",
+    "branch": 0,
+    "createtime": "2024-11-07T15:20:00",
+    "modifytime": "2024-11-07T15:20:00",
+    "n1": 12,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2024-11-07T00:00:00",
+    "fil_add": 5,
+    "fil_exec": 5,
+    "type_comm": 3,
+    "num_dem": 441,
+    "ndog": "",
+    "datedog": null,
+    "nz": "5-5-3-00441-24",
+    "paytype": 0,
+    "dem_type": 15,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1629,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 26008087,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование пр-ства земл. работ",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:41:34.972567",
+    "database": "dog",
+    "json_filename": "leads_21990.json"
+  },
+  "json_data": {
+    "id": "21990",
+    "uid": "52-01-0000142",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-13T15:40:42.527+03:00",
+    "updated_at": "2025-02-13T15:42:45.417+03:00",
+    "status": "document_check",
+    "application_datetime": "2025-02-13T15:40:43.000+03:00",
+    "send_date": "2025-02-13T15:40:43.022+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1790689,
+    "eog_num": "",
+    "fl_id": 14436,
+    "addrob": "606150 Нижегородская обл., Вачский р-н, с.Беляйково ул.Глебово д. 98 А",
+    "prim": "Согласование пр-ства земл. работ",
+    "branch": 12,
+    "createtime": "2025-02-13T10:28:00",
+    "modifytime": "2025-02-13T10:28:00",
+    "n1": 12,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2025-02-13T00:00:00",
+    "fil_add": 5,
+    "fil_exec": 5,
+    "type_comm": 3,
+    "num_dem": 36,
+    "ndog": "",
+    "datedog": null,
+    "nz": "5-5-3-00036-25",
+    "paytype": 1,
+    "dem_type": 15,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1128,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование пр-ства земл. работ",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

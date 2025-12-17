@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:37:26.608057",
+    "database": "dog",
+    "json_filename": "leads_1507.json"
+  },
+  "json_data": {
+    "id": "1507",
+    "uid": "52-ЗГО-000017",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "п",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T14:18:51.055+03:00",
+    "updated_at": "2021-10-20T17:26:13.146+03:00",
+    "status": "denied",
+    "application_datetime": "2021-04-05T14:18:52.000+03:00",
+    "send_date": "2021-04-05T14:18:52.376+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1339206,
+    "eog_num": null,
+    "fl_id": 783580,
+    "addrob": "Городецкий р-н рп. Первомайский (Первомайский с/с) ул. Апрельская, д.5",
+    "prim": "Ремонтные работы",
+    "branch": 26,
+    "createtime": "2021-04-05T13:42:00",
+    "modifytime": "2021-04-05T13:42:00",
+    "n1": 5,
+    "n2": 1,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-04-05T00:00:00",
+    "fil_add": 4,
+    "fil_exec": 4,
+    "type_comm": 2,
+    "num_dem": 3177,
+    "ndog": "",
+    "datedog": null,
+    "nz": "4-4-2-03177-21",
+    "paytype": 0,
+    "dem_type": 12,
+    "pay_client": 60,
+    "price": 1,
+    "no_delete": true,
+    "createdby": 1091,
+    "modifiedby": 0,
+    "source": 3,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 931526,
+    "dem_type_info": {
+      "name_type": "Ремонтные работы",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "п",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

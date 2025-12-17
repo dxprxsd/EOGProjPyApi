@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:18:55.772174",
+    "database": "dog",
+    "json_filename": "leads_21501.json"
+  },
+  "json_data": {
+    "id": "21501",
+    "uid": "46-01-0000030",
+    "user_full_name": null,
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2024-11-18T14:03:30.489+03:00",
+    "updated_at": "2024-11-18T14:05:32.322+03:00",
+    "status": "document_check",
+    "application_datetime": "2024-11-18T14:03:31.000+03:00",
+    "send_date": "2024-11-18T14:03:30.586+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1766937,
+    "eog_num": "",
+    "fl_id": 1023690,
+    "addrob": "606440, Нижегородская обл., Бор г., Киселева ул., д. 6, кв. 1",
+    "prim": "Уст-ка, замена ВДГО (с проектом)",
+    "branch": 5,
+    "createtime": "2024-11-18T16:22:00",
+    "modifytime": "2024-11-18T00:00:00",
+    "n1": 5,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2024-11-18T00:00:00",
+    "fil_add": 4,
+    "fil_exec": 4,
+    "type_comm": 1,
+    "num_dem": 89,
+    "ndog": "",
+    "datedog": null,
+    "nz": "4-4-1-00089-24",
+    "paytype": 0,
+    "dem_type": 9,
+    "pay_client": 82,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1873,
+    "modifiedby": 1873,
+    "source": 0,
+    "id_currant_d": 26248252,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Уст-ка, замена ВДГО (с проектом)",
+      "user_perm": "1",
+      "type_comm": "1",
+      "name_short": "ВДГО"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

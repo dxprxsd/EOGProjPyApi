@@ -1,0 +1,219 @@
+{
+  "id": "1501",
+  "type": "lead",
+  "attributes": {
+    "id": 1501,
+    "registrate_date": null,
+    "uid": "52-ТУ-000009",
+    "status": "document_check",
+    "created_at": "2021-04-05T09:22:17.548+03:00",
+    "updated_at": "2023-11-02T17:15:19.066+03:00",
+    "service_id": 1,
+    "send_date": "2021-04-05T09:24:05.375+03:00",
+    "admin_name": "Морозов Владислав Андреевич",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "user_name": "НО ТИВ",
+    "sla_date": null,
+    "department": null,
+    "phase": null,
+    "user_id": 381,
+    "user_full_name": "  ",
+    "user_passport": {
+      "date": null
+    },
+    "user_phone": "+72322343243",
+    "user_email": "testing_altai_ur@mail.com",
+    "from_contract": null,
+    "type": null,
+    "object_name": "",
+    "gas_object_type": "23432432",
+    "last_tu_number": null,
+    "last_tu_date": null,
+    "planned_gas_consumption": null,
+    "owner": null,
+    "connection_in_boundaries": null,
+    "internal_pipe_construction": null,
+    "supply_gas_equipment": null,
+    "install_gas_equipment": null,
+    "supply_gas_metering": null,
+    "install_gas_metering": null,
+    "implementing_supply_gas_equipment": null,
+    "reason": null,
+    "connection_points": null,
+    "okved": null,
+    "representative": null,
+    "surveying_document": null,
+    "gas_consumption_characteristics": null,
+    "send_expired": false,
+    "uploaded_files": null,
+    "expired": false,
+    "status_changed_at": null,
+    "user_notification": false,
+    "status_set_at": {},
+    "gas_using_devices": null,
+    "gas_metering_device": null,
+    "residents": null,
+    "heated_rooms_info": null,
+    "domestic_gas_equipment_maintenance_contract": null,
+    "social_support": null,
+    "social_support_document": null,
+    "gas_consumption_types": null,
+    "domestic_gas_equipment_maintenance": null,
+    "gas_supply": null,
+    "expired_days": null,
+    "sla_days": null,
+    "has_confidant": false,
+    "note": "",
+    "contract_sign_type": null,
+    "snt_name": null,
+    "snt_inn": null,
+    "preferential_category": false,
+    "coordination_status_changed_on": null,
+    "coordination_status_changed_days_ago": 0,
+    "application_datetime": "2021-04-05T09:24:05.000+03:00",
+    "quality_mark": null,
+    "quality_verified_at": null,
+    "user_legal_address": {
+      "id": 1672,
+      "addressable_type": "User",
+      "addressable_id": 381,
+      "kind": "legal",
+      "street": "ул. Псковская ",
+      "city": "г. Псков",
+      "region": null,
+      "country": null,
+      "zip_code": "420111",
+      "lat": null,
+      "lng": null,
+      "house": "14 кв. 234",
+      "created_at": "2021-03-26T08:52:33.788+03:00",
+      "updated_at": "2021-03-26T08:52:33.788+03:00",
+      "area": null,
+      "settlement": null,
+      "block": null,
+      "room": null,
+      "flat": null,
+      "region_fias_id": null,
+      "area_fias_id": null,
+      "city_fias_id": null,
+      "street_fias_id": null,
+      "house_fias_id": null,
+      "extra": null,
+      "cadastral_number": null,
+      "deleted_at": null,
+      "cadastral_home_number": null,
+      "oktmo": null,
+      "title": null,
+      "settlement_fias_id": null,
+      "has_capital_construction": true,
+      "okato": null,
+      "room_type": null,
+      "settlement_type_full": null,
+      "region_object_id": null
+    },
+    "correspondence_address": null
+  },
+  "relationships": {
+    "user": {
+      "data": {
+        "id": "381",
+        "type": "user"
+      }
+    },
+    "confidant_user": {
+      "data": null
+    },
+    "admin": {
+      "data": {
+        "id": "349",
+        "type": "admin"
+      }
+    },
+    "mfc_manager": {
+      "data": null
+    },
+    "service": {
+      "data": {
+        "id": "1",
+        "type": "service"
+      }
+    },
+    "source": {
+      "data": {
+        "id": "3",
+        "type": "source"
+      }
+    },
+    "branch": {
+      "data": {
+        "id": "72",
+        "type": "branch"
+      }
+    },
+    "region": {
+      "data": null
+    },
+    "cancellation_reason": {
+      "data": null
+    },
+    "annullation_reason": {
+      "data": null
+    },
+    "rejection_reason": {
+      "data": null
+    },
+    "attorney": {
+      "data": null
+    },
+    "organization": {
+      "data": {
+        "id": "28",
+        "type": "organization"
+      }
+    },
+    "gas_object_address": {
+      "data": {
+        "id": "1867",
+        "type": "address"
+      }
+    },
+    "contract": {
+      "data": {
+        "id": "3784",
+        "type": "contract"
+      }
+    },
+    "specification_agreement": {
+      "data": null
+    },
+    "inventory_object": {
+      "data": null
+    },
+    "social_assistance": {
+      "data": null
+    },
+    "protocol_mismatches": {
+      "data": []
+    },
+    "regions": {
+      "data": [
+        {
+          "id": "28",
+          "type": "region"
+        },
+        {
+          "id": "28",
+          "type": "region"
+        }
+      ]
+    },
+    "gas_object_addresses": {
+      "data": [
+        {
+          "id": "1867",
+          "type": "address"
+        }
+      ]
+    }
+  }
+}

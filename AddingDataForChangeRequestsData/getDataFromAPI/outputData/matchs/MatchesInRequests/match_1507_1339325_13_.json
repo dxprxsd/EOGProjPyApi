@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:37:26.617677",
+    "database": "dog",
+    "json_filename": "leads_1507.json"
+  },
+  "json_data": {
+    "id": "1507",
+    "uid": "52-ЗГО-000017",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "п",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T14:18:51.055+03:00",
+    "updated_at": "2021-10-20T17:26:13.146+03:00",
+    "status": "denied",
+    "application_datetime": "2021-04-05T14:18:52.000+03:00",
+    "send_date": "2021-04-05T14:18:52.376+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1339325,
+    "eog_num": null,
+    "fl_id": 783639,
+    "addrob": "г. Богородск пер. Огарева, д.1 В кв.13",
+    "prim": "Инструктаж при выдаче аб. книжки",
+    "branch": 4,
+    "createtime": "2021-04-05T16:02:00",
+    "modifytime": "2021-04-05T16:02:00",
+    "n1": 4,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-04-05T00:00:00",
+    "fil_add": 3,
+    "fil_exec": 3,
+    "type_comm": 2,
+    "num_dem": 3796,
+    "ndog": "",
+    "datedog": null,
+    "nz": "3-3-2-03796-21",
+    "paytype": 1,
+    "dem_type": 13,
+    "pay_client": 55,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 622,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 93000,
+    "dem_type_info": {
+      "name_type": "Инструктаж при выдаче аб. книжки",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "п",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

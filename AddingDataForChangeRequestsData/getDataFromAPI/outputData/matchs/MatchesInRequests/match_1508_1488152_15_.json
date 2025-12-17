@@ -1,0 +1,98 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 4,
+    "strong_matches": 1,
+    "weak_matches": 1,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:50:11.377997",
+    "database": "dog",
+    "json_filename": "leads_1508.json"
+  },
+  "json_data": {
+    "id": "1508",
+    "uid": "52-ЗГО-000019",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "3",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T15:33:00.915+03:00",
+    "updated_at": "2021-10-20T17:26:13.188+03:00",
+    "status": "done",
+    "application_datetime": "2021-04-05T15:33:01.000+03:00",
+    "send_date": "2021-04-05T15:33:00.953+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1488152,
+    "eog_num": null,
+    "fl_id": 34394,
+    "addrob": "603022, Нижегородская обл., Нижний Новгород г., Тимирязева ул., д. 1, Проект выноса из зоны реконструкции объекта \"магистральная теплотрасса отопления на участке от точки в 30 м на Ю-в от Ю-В угла д. 1 по ул. Тимирязева до точки в 13м на З от Ю-З угла д. 12 по ул. Пушкина в г. Нижний Новгород\" 2-х кабельных линий 6кв АО \"Нижегородский водоканал\" на участке: от КТПн \"Оранжерейная\" ул. Оранжерейная, 44 до ТП-43 ул. Гагарина, 9",
+    "prim": "Согласование производства земляных работ. ЮЛ",
+    "branch": 0,
+    "createtime": "2022-04-28T16:02:00",
+    "modifytime": "2022-04-28T16:02:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": false,
+    "datesost": "2022-04-28T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 3,
+    "num_dem": 468,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-3-00468-22",
+    "paytype": 0,
+    "dem_type": 15,
+    "pay_client": 0,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 1155309,
+    "notification_method": 0,
+    "id_object": 0,
+    "dem_type_info": {
+      "name_type": "Согласование пр-ства земл. работ",
+      "user_perm": "1",
+      "type_comm": "3",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "3",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": [
+      {
+        "match_type": "Совпадение типа заявки",
+        "description": "Обнаружено совпадение по типу заявки",
+        "json_fields": {
+          "comment": "",
+          "object_name": "3",
+          "organization": "ПАО «Газпром газораспределение Нижний Новгород»"
+        },
+        "db_type_info": {
+          "type_id": 15,
+          "type_name": "Согласование пр-ства земл. работ",
+          "type_comment": "3",
+          "type_short": ""
+        },
+        "matches_found": [
+          "Комментарий типа: 3"
+        ],
+        "match_score": 3
+      }
+    ]
+  }
+}

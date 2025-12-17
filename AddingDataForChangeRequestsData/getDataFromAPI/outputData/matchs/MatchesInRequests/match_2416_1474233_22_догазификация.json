@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:47:56.414299",
+    "database": "dog",
+    "json_filename": "leads_2416.json"
+  },
+  "json_data": {
+    "id": "2416",
+    "uid": "52-01-0000046",
+    "user_full_name": "Пачкова Марина Владимировна",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-24T15:42:57.457+03:00",
+    "updated_at": "2022-12-20T12:00:18.713+03:00",
+    "status": "cancelled",
+    "application_datetime": "2021-08-24T15:42:58.000+03:00",
+    "send_date": "2021-08-24T15:42:57.511+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1474233,
+    "eog_num": "52-01-0000046",
+    "fl_id": 785003,
+    "addrob": "Нижегородская область, г. Бор д. Линдо-Пустынь (Кантауровский с/с)  А, уч.63",
+    "prim": "аннулирована",
+    "branch": 5,
+    "createtime": "2022-03-23T14:00:00",
+    "modifytime": "2022-05-20T00:00:00",
+    "n1": 5,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2022-03-23T00:00:00",
+    "fil_add": 4,
+    "fil_exec": 4,
+    "type_comm": 8,
+    "num_dem": 1042,
+    "ndog": "",
+    "datedog": null,
+    "nz": "4-4-8-01042-22",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 82,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1381,
+    "modifiedby": 1381,
+    "source": 5,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1337380,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000046",
+        "db_value": "52-01-0000046"
+      }
+    ],
+    "type_matches": []
+  }
+}

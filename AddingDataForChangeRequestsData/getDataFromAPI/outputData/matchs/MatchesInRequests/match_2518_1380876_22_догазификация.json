@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:26:25.920774",
+    "database": "dog",
+    "json_filename": "leads_2518.json"
+  },
+  "json_data": {
+    "id": "2518",
+    "uid": "52-01-0000098",
+    "user_full_name": "Макаров Сергей Владимирович",
+    "user_phone": null,
+    "user_email": null,
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-08-25T14:13:09.356+03:00",
+    "updated_at": "2022-12-20T12:00:19.472+03:00",
+    "status": "gas_start",
+    "application_datetime": "2021-08-25T14:13:10.000+03:00",
+    "send_date": "2021-08-25T14:13:09.644+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1380876,
+    "eog_num": "52-01-0000098",
+    "fl_id": 808506,
+    "addrob": "Р.Ф., Нижегордская область, Володарский муниципальный район, сельское поселение Ильинский сельсовет, поселок Ильино, улица Луговая, дом 7 кад.номер здания 52:22:0700027:551",
+    "prim": "Догазификация",
+    "branch": 7,
+    "createtime": "2021-08-09T11:42:00",
+    "modifytime": "2022-09-15T00:00:00",
+    "n1": 7,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-08-09T00:00:00",
+    "fil_add": 1,
+    "fil_exec": 1,
+    "type_comm": 8,
+    "num_dem": 9,
+    "ndog": "",
+    "datedog": null,
+    "nz": "1-1-8-00009-21",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 58,
+    "price": 0,
+    "no_delete": false,
+    "createdby": 1182,
+    "modifiedby": 1274,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1351199,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000098",
+        "db_value": "52-01-0000098"
+      }
+    ],
+    "type_matches": []
+  }
+}

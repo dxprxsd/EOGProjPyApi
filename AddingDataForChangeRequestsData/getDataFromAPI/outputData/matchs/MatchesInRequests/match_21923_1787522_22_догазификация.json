@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:45:41.492338",
+    "database": "dog",
+    "json_filename": "leads_21923.json"
+  },
+  "json_data": {
+    "id": "21923",
+    "uid": "64-02-0000081",
+    "user_full_name": "Анемяч3 Анилвиъ3 Укбичег3",
+    "user_phone": "",
+    "user_email": null,
+    "object_name": "4",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-01-31T00:10:05.964+03:00",
+    "updated_at": "2025-02-27T13:44:59.052+03:00",
+    "status": "in_progress",
+    "application_datetime": "2025-01-31T00:10:06.000+03:00",
+    "send_date": "2025-01-31T00:10:06.061+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1787522,
+    "eog_num": "52-01-0077967",
+    "fl_id": 1035240,
+    "addrob": "606440, Нижегородская обл., Бор г., Уткино (Кантауровский с/с) д., д. 36",
+    "prim": "Догазификация",
+    "branch": 5,
+    "createtime": "2025-01-31T14:38:00",
+    "modifytime": "2025-07-02T00:00:00",
+    "n1": 50,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2025-01-31T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 4,
+    "type_comm": 8,
+    "num_dem": 72,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-4-8-00072-25",
+    "paytype": 0,
+    "dem_type": 22,
+    "pay_client": 82,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1119,
+    "modifiedby": 691,
+    "source": 5,
+    "id_currant_d": 29542326,
+    "notification_method": 2,
+    "id_object": 1575515,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "4",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

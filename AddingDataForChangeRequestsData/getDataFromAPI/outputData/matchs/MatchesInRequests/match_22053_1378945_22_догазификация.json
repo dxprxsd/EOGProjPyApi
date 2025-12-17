@@ -1,0 +1,78 @@
+{
+  "match_info": {
+    "match_level": "high",
+    "total_score": 3,
+    "strong_matches": 1,
+    "weak_matches": 0,
+    "total_matches": 1,
+    "comparison_date": "2025-12-17T10:36:36.598904",
+    "database": "dog",
+    "json_filename": "leads_22053.json"
+  },
+  "json_data": {
+    "id": "22053",
+    "uid": "52-01-0000149",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-17T15:24:45.726+03:00",
+    "updated_at": "2025-02-17T23:05:24.649+03:00",
+    "status": "annulled",
+    "application_datetime": "2025-02-17T15:24:46.000+03:00",
+    "send_date": "2025-02-17T15:24:46.179+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1378945,
+    "eog_num": "52-01-0000149",
+    "fl_id": 807033,
+    "addrob": "Деревня Старково, Володарский район, ул. Солнечная, д.1",
+    "prim": "Догазификация",
+    "branch": 7,
+    "createtime": "2021-08-04T15:07:00",
+    "modifytime": "2022-04-26T00:00:00",
+    "n1": 7,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-08-04T00:00:00",
+    "fil_add": 1,
+    "fil_exec": 1,
+    "type_comm": 8,
+    "num_dem": 5,
+    "ndog": "",
+    "datedog": null,
+    "nz": "1-1-8-00005-21",
+    "paytype": 1,
+    "dem_type": 22,
+    "pay_client": 58,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1183,
+    "modifiedby": 1182,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 1350970,
+    "dem_type_info": {
+      "name_type": "Догазификация",
+      "user_perm": "1",
+      "type_comm": "8",
+      "name_short": "догазификация"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "UID/EOG номер",
+        "description": "Совпадение UID из JSON с EOG номером из БД",
+        "json_value": "52-01-0000149",
+        "db_value": "52-01-0000149"
+      }
+    ],
+    "type_matches": []
+  }
+}

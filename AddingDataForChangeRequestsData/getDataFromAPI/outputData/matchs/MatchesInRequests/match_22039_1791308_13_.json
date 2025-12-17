@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:17:36.732735",
+    "database": "dog",
+    "json_filename": "leads_22039.json"
+  },
+  "json_data": {
+    "id": "22039",
+    "uid": "52-01-0000145",
+    "user_full_name": "Тестов Тест Тестович",
+    "user_phone": "+79992223344",
+    "user_email": "test@abr.tech",
+    "object_name": null,
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-02-17T10:21:34.602+03:00",
+    "updated_at": "2025-02-17T10:23:37.351+03:00",
+    "status": "document_check",
+    "application_datetime": "2025-02-17T10:21:35.000+03:00",
+    "send_date": "2025-02-17T10:21:35.200+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1791308,
+    "eog_num": "",
+    "fl_id": 1037301,
+    "addrob": "г. Нижний Новгород, ул. Снежная, д. 21, кв. 12",
+    "prim": "Инструктаж при выдаче аб. книжки",
+    "branch": 18,
+    "createtime": "2025-02-17T08:19:00",
+    "modifytime": "2025-02-17T08:19:00",
+    "n1": 21,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2025-02-17T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 2,
+    "num_dem": 2983,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-2-02983-25",
+    "paytype": 1,
+    "dem_type": 13,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1794,
+    "modifiedby": 0,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 911683,
+    "dem_type_info": {
+      "name_type": "Инструктаж при выдаче аб. книжки",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Даты обновления",
+        "description": "Совпадение дат обновления",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

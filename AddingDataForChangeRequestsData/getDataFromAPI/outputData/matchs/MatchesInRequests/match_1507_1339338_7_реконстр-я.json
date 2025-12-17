@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:37:26.619698",
+    "database": "dog",
+    "json_filename": "leads_1507.json"
+  },
+  "json_data": {
+    "id": "1507",
+    "uid": "52-ЗГО-000017",
+    "user_full_name": "Алтайский Тестовый Один",
+    "user_phone": "+74565465464",
+    "user_email": "testing_altai_fl@mail.ru",
+    "object_name": "п",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2021-04-05T14:18:51.055+03:00",
+    "updated_at": "2021-10-20T17:26:13.146+03:00",
+    "status": "denied",
+    "application_datetime": "2021-04-05T14:18:52.000+03:00",
+    "send_date": "2021-04-05T14:18:52.376+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1339338,
+    "eog_num": null,
+    "fl_id": 422092,
+    "addrob": "Р.Ф., Нижегородская область,г. Дзержинск, п. Гавриловка, ул. Луговая, д.28",
+    "prim": "Реконструкция, перекладка",
+    "branch": 7,
+    "createtime": "2021-04-05T16:14:00",
+    "modifytime": "2021-10-06T00:00:00",
+    "n1": 7,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2021-04-05T00:00:00",
+    "fil_add": 1,
+    "fil_exec": 1,
+    "type_comm": 1,
+    "num_dem": 45,
+    "ndog": "",
+    "datedog": null,
+    "nz": "1-1-1-00045-21",
+    "paytype": 1,
+    "dem_type": 7,
+    "pay_client": 58,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1182,
+    "modifiedby": 1174,
+    "source": 0,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 893299,
+    "dem_type_info": {
+      "name_type": "Реконструкция, перекладка",
+      "user_perm": "1",
+      "type_comm": "1",
+      "name_short": "реконстр-я"
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "п",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}

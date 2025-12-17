@@ -1,0 +1,84 @@
+{
+  "match_info": {
+    "match_level": "medium",
+    "total_score": 2,
+    "strong_matches": 0,
+    "weak_matches": 2,
+    "total_matches": 2,
+    "comparison_date": "2025-12-17T10:45:41.495009",
+    "database": "dog",
+    "json_filename": "leads_21923.json"
+  },
+  "json_data": {
+    "id": "21923",
+    "uid": "64-02-0000081",
+    "user_full_name": "Анемяч3 Анилвиъ3 Укбичег3",
+    "user_phone": "",
+    "user_email": null,
+    "object_name": "4",
+    "organization_name": "ПАО «Газпром газораспределение Нижний Новгород»",
+    "created_at": "2025-01-31T00:10:05.964+03:00",
+    "updated_at": "2025-02-27T13:44:59.052+03:00",
+    "status": "in_progress",
+    "application_datetime": "2025-01-31T00:10:06.000+03:00",
+    "send_date": "2025-01-31T00:10:06.061+03:00",
+    "comment": ""
+  },
+  "db_data": {
+    "id": 1787536,
+    "eog_num": "",
+    "fl_id": 665917,
+    "addrob": "г. Нижний Новгород, ул. Героя Бахтина, д. 3, кв. 4",
+    "prim": "Ремонтные работы",
+    "branch": 18,
+    "createtime": "2025-01-31T15:22:00",
+    "modifytime": "2025-01-31T15:22:00",
+    "n1": 21,
+    "n2": 0,
+    "ogs": false,
+    "uf": true,
+    "datesost": "2025-01-31T00:00:00",
+    "fil_add": 7,
+    "fil_exec": 7,
+    "type_comm": 2,
+    "num_dem": 1964,
+    "ndog": "",
+    "datedog": null,
+    "nz": "7-7-2-01964-25",
+    "paytype": 1,
+    "dem_type": 12,
+    "pay_client": 54,
+    "price": 1,
+    "no_delete": false,
+    "createdby": 1271,
+    "modifiedby": 0,
+    "source": 3,
+    "id_currant_d": 0,
+    "notification_method": 0,
+    "id_object": 726126,
+    "dem_type_info": {
+      "name_type": "Ремонтные работы",
+      "user_perm": "1",
+      "type_comm": "2",
+      "name_short": ""
+    }
+  },
+  "matches": {
+    "summary": "Найденные совпадения между JSON и записью БД:",
+    "matches_list": [
+      {
+        "match_type": "Даты создания",
+        "description": "Совпадение дат создания",
+        "json_value": "N/A",
+        "db_value": "N/A"
+      },
+      {
+        "match_type": "Название объекта в адресе",
+        "description": "Название объекта найдено в адресе БД",
+        "json_value": "4",
+        "db_value": "N/A"
+      }
+    ],
+    "type_matches": []
+  }
+}
